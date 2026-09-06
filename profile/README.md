@@ -30,6 +30,11 @@ VANISUR construye el sitio, el panel de gestión y el CRM que un negocio necesit
 - Un motor compartido (`crm-core`) se sincroniza a todas las verticales.
 - Stack: Next.js, TypeScript, Node.js, Prisma, Supabase, Firebase, Vercel, Mercado Pago.
 
+**En desarrollo**
+
+- [VANISUR FLEX](https://www.vanisur.com/flex): operaciones logísticas en un solo flujo, pedidos (OMS), depósito (WMS) y transporte (TMS), con IA para asignación, picking y rutas. Prototipo existente; todavía no es contratable.
+- [Vanisur Platform](https://www.vanisur.com/platform): identidad, memoria, acciones, permisos y auditoría para que agentes de IA operen una empresa de forma controlada. Hoy están disponibles los productos de IA aplicada y los verticales; Vanisur Trust está en desarrollo.
+
 El código de los productos es privado. Para hablar de un proyecto: [vanisurdigital@gmail.com](mailto:vanisurdigital@gmail.com) o [vanisur.com](https://www.vanisur.com).
 
 <br/>
